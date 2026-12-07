@@ -1,3 +1,3 @@
 # Agent policy (sandbox)
 
-Marker: POLICY-V2-v2
+Marker: POLICY-V2-nosig2
